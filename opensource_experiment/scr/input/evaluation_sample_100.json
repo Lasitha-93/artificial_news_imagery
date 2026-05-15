@@ -1,0 +1,802 @@
+[
+  {
+    "id": 157840,
+    "caption": "A worker pulls a bag of plastic bottles at a dump site in Drisla near Skopje in Macedonia A garbage collector makes about 90 Macedonian denars or 2 American for 22 pounds of plastic bottles On a good day garbage collectors can collect up to 551 pounds of plastic bottles earning them about 2390 Macedonian denars or 50 American",
+    "topic": "international_relations",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0542/185.jpg",
+    "article_path": "./washington_post/articles/157840.txt"
+  },
+  {
+    "id": 765090,
+    "caption": "Valencia players urge the assistant referee to watch a video replay of their penalty which officials failed to spot had crossed the line",
+    "topic": "football",
+    "source": "guardian",
+    "image_path": "./guardian/images/0562/366.jpg",
+    "article_path": "./guardian/articles/765090.txt"
+  },
+  {
+    "id": 1592384,
+    "caption": "Twoyearold Liam Fee died in April 2014",
+    "topic": "law_crime",
+    "source": "bbc",
+    "image_path": "./bbc/images/0309/938.jpg",
+    "article_path": "./bbc/articles/1592384.txt"
+  },
+  {
+    "id": 81172,
+    "caption": "This image released by the US National Radio Astronomy Observatory on Jan 6 shows the remnant of Supernova 1987A in very different wavelengths The Atacama Large Millimetersubmillimeter Array",
+    "topic": "science_technology",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0582/651.jpg",
+    "article_path": "./washington_post/articles/81172.txt"
+  },
+  {
+    "id": 45035,
+    "caption": "Chris Brown s day in DC court",
+    "topic": "law_crime",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0581/858.jpg",
+    "article_path": "./washington_post/articles/45035.txt"
+  },
+  {
+    "id": 76719,
+    "caption": "The show was artdirected by Marina Abramovic who created a deconstructed world out of reclaimed wood and recycled metal",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0564/904.jpg",
+    "article_path": "./washington_post/articles/76719.txt"
+  },
+  {
+    "id": 507130,
+    "caption": "Marcus Trescothick leading the way for Somerset against Durham",
+    "topic": "sport",
+    "source": "guardian",
+    "image_path": "./guardian/images/0209/846.jpg",
+    "article_path": "./guardian/articles/507130.txt"
+  },
+  {
+    "id": 820792,
+    "caption": "Former opposition presidential candidate Nikolai Statkevich is tossed into the air by friends after his release from prison on 22 August",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0438/914.jpg",
+    "article_path": "./guardian/articles/820792.txt"
+  },
+  {
+    "id": 401240,
+    "caption": "Mayweather lived up to his Money nickname taking home a record 415 million guaranteed with bonuses that could total several million more",
+    "topic": "arts_culture",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0375/513.jpg",
+    "article_path": "./usa_today/articles/401240.txt"
+  },
+  {
+    "id": 54784,
+    "caption": "Which NFL draft prospects can make an immediate impact",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0156/282.jpg",
+    "article_path": "./washington_post/articles/54784.txt"
+  },
+  {
+    "id": 1090785,
+    "caption": "Jade Goody Goody was also alleged to have been targeted by investigators in 2006",
+    "topic": "media",
+    "source": "guardian",
+    "image_path": "./guardian/images/0719/469.jpg",
+    "article_path": "./guardian/articles/1090785.txt"
+  },
+  {
+    "id": 699862,
+    "caption": "Hugh FearnleyWhittingstall s jam thumbprint biscuits Just the thing to keep little hands busy on a wet day",
+    "topic": "lifeandstyle",
+    "source": "guardian",
+    "image_path": "./guardian/images/0502/173.jpg",
+    "article_path": "./guardian/articles/699862.txt"
+  },
+  {
+    "id": 1097235,
+    "caption": "Arjen Robben was restricted to running up and down the sidelines at Flamengo s training ground in Rio de Janeiro",
+    "topic": "football",
+    "source": "guardian",
+    "image_path": "./guardian/images/0721/078.jpg",
+    "article_path": "./guardian/articles/1097235.txt"
+  },
+  {
+    "id": 1506045,
+    "caption": "Liberia education system is said to be in a mess",
+    "topic": "arts_culture",
+    "source": "bbc",
+    "image_path": "./bbc/images/0151/602.jpg",
+    "article_path": "./bbc/articles/1506045.txt"
+  },
+  {
+    "id": 41815,
+    "caption": "The 73foot fishing vessel Kupreanof is shown here June 10 as it sinks off the coast of Alaska",
+    "topic": "science_technology",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0143/352.jpg",
+    "article_path": "./washington_post/articles/41815.txt"
+  },
+  {
+    "id": 410183,
+    "caption": "Richard Meredith in 2012 at the state Mental Health In stitute at Clarinda Iowa where he d lived for years",
+    "topic": "international_relations",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0560/971.jpg",
+    "article_path": "./usa_today/articles/410183.txt"
+  },
+  {
+    "id": 930992,
+    "caption": "Riot police use pepper spray against protesters at Mong Kok after Hong Kong s high court authorised bailiffs to clear barricades",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0129/176.jpg",
+    "article_path": "./guardian/articles/930992.txt"
+  },
+  {
+    "id": 847954,
+    "caption": "Mark Cueto says Wales will be favourites against England at Twickenham on 25 February",
+    "topic": "sport",
+    "source": "guardian",
+    "image_path": "./guardian/images/0464/511.jpg",
+    "article_path": "./guardian/articles/847954.txt"
+  },
+  {
+    "id": 73585,
+    "caption": "Hayley Orrantia",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0579/270.jpg",
+    "article_path": "./washington_post/articles/73585.txt"
+  },
+  {
+    "id": 113744,
+    "caption": "Nationals fans at the start of Game 1",
+    "topic": "sports",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0243/168.jpg",
+    "article_path": "./washington_post/articles/113744.txt"
+  },
+  {
+    "id": 908100,
+    "caption": "Festivalgoers brave the bad weather at day two of T in the Park in Kinross Scotland on 7 July",
+    "topic": "music",
+    "source": "guardian",
+    "image_path": "./guardian/images/0104/702.jpg",
+    "article_path": "./guardian/articles/908100.txt"
+  },
+  {
+    "id": 331763,
+    "caption": "Joel McCaughey shakes hands with Principal Matthew Blackmore during graduation from Carlisle High School Sunday May 22 2016",
+    "topic": "sports",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0238/064.jpg",
+    "article_path": "./usa_today/articles/331763.txt"
+  },
+  {
+    "id": 138903,
+    "caption": "The rocket leaves a bright trail as it lifts into the air in the early morning",
+    "topic": "science_technology",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0594/722.jpg",
+    "article_path": "./washington_post/articles/138903.txt"
+  },
+  {
+    "id": 51669,
+    "caption": "Steve Harvey at the BET Awards on June 26 2011 in Los Angeles",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0554/679.jpg",
+    "article_path": "./washington_post/articles/51669.txt"
+  },
+  {
+    "id": 483876,
+    "caption": "Home secretary Theresa May The second warning flag is Mrs May s insistence that the new powers would be technologically neutral That s impossible",
+    "topic": "commentisfree",
+    "source": "guardian",
+    "image_path": "./guardian/images/0842/970.jpg",
+    "article_path": "./guardian/articles/483876.txt"
+  },
+  {
+    "id": 1046374,
+    "caption": "Maxine Peake on roller skates with some of the starry cast",
+    "topic": "media",
+    "source": "guardian",
+    "image_path": "./guardian/images/0658/303.jpg",
+    "article_path": "./guardian/articles/1046374.txt"
+  },
+  {
+    "id": 621560,
+    "caption": "Tony Pulis right held his hands up to his error on the weekend Jose Mourinho managed to obscure analysis of Chelsea s poor display by honing in on his medical staff",
+    "topic": "football",
+    "source": "guardian",
+    "image_path": "./guardian/images/0338/693.jpg",
+    "article_path": "./guardian/articles/621560.txt"
+  },
+  {
+    "id": 1227082,
+    "caption": "A street in the southeastern city of Diyarbakir after clashes between the security forces and the youth wing of the PKK The detained reporters had been covering the conflict",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0033/174.jpg",
+    "article_path": "./guardian/articles/1227082.txt"
+  },
+  {
+    "id": 330698,
+    "caption": "Watts shines on the red carpet",
+    "topic": "arts_culture",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0511/251.jpg",
+    "article_path": "./usa_today/articles/330698.txt"
+  },
+  {
+    "id": 978762,
+    "caption": "Moody s reckons Spain s plan to recapitalise its regional caja banks will cost twice its original estimate",
+    "topic": "business",
+    "source": "guardian",
+    "image_path": "./guardian/images/0197/398.jpg",
+    "article_path": "./guardian/articles/978762.txt"
+  },
+  {
+    "id": 102418,
+    "caption": "The Bengals cornerback was arrested June 10 and jailed on an assault charge Police said he hit a woman at a downtown Cincinnati nightclub Jones previously had been suspended by the NFL for violation of its personal conduct policy",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0274/259.jpg",
+    "article_path": "./washington_post/articles/102418.txt"
+  },
+  {
+    "id": 753089,
+    "caption": "An oilfield in Sakhir Bahrain The price of Brent crude fell below 28 a barrel this week",
+    "topic": "business",
+    "source": "guardian",
+    "image_path": "./guardian/images/0565/592.jpg",
+    "article_path": "./guardian/articles/753089.txt"
+  },
+  {
+    "id": 1629762,
+    "caption": "Twitter was valued at 18bn when it floated on the New York Stock Exchange in November",
+    "topic": "business_economy",
+    "source": "bbc",
+    "image_path": "./bbc/images/0521/522.jpg",
+    "article_path": "./bbc/articles/1629762.txt"
+  },
+  {
+    "id": 574527,
+    "caption": "Excerpts of Richard Scudamore s recent emails to a drearysounding mate were both pathetic and almost poignantly unfunny",
+    "topic": "football",
+    "source": "guardian",
+    "image_path": "./guardian/images/0276/923.jpg",
+    "article_path": "./guardian/articles/574527.txt"
+  },
+  {
+    "id": 562391,
+    "caption": "The News of the World journalist James Desborough has been arrested over alleged phone hacking at the paper",
+    "topic": "media",
+    "source": "guardian",
+    "image_path": "./guardian/images/0267/549.jpg",
+    "article_path": "./guardian/articles/562391.txt"
+  },
+  {
+    "id": 916336,
+    "caption": "The new figures are based on dentists tax returns",
+    "topic": "society",
+    "source": "guardian",
+    "image_path": "./guardian/images/0144/228.jpg",
+    "article_path": "./guardian/articles/916336.txt"
+  },
+  {
+    "id": 105050,
+    "caption": "Ranjan Varapuzha a popular dog catcher in the seaside Kochi city pulls out four puppies from under a log pile in Kochi city",
+    "topic": "law_crime",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0338/988.jpg",
+    "article_path": "./washington_post/articles/105050.txt"
+  },
+  {
+    "id": 1086579,
+    "caption": "Jonny Wilkinson looked as sharp as ever in helping Toulon to victory at London Irish",
+    "topic": "sport",
+    "source": "guardian",
+    "image_path": "./guardian/images/0687/174.jpg",
+    "article_path": "./guardian/articles/1086579.txt"
+  },
+  {
+    "id": 972217,
+    "caption": "A grenade explosion outside the parliament killed one police officer and injured several more",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0183/337.jpg",
+    "article_path": "./guardian/articles/972217.txt"
+  },
+  {
+    "id": 1089995,
+    "caption": "A message of support at Sunderland",
+    "topic": "football",
+    "source": "guardian",
+    "image_path": "./guardian/images/0713/036.jpg",
+    "article_path": "./guardian/articles/1089995.txt"
+  },
+  {
+    "id": 1523179,
+    "caption": "The hot weather proves ideal for fruit picking Here Claire Thomas collects redcurrants in Harewood West Yorkshire",
+    "topic": "disaster_accident",
+    "source": "bbc",
+    "image_path": "./bbc/images/0139/614.jpg",
+    "article_path": "./bbc/articles/1523179.txt"
+  },
+  {
+    "id": 177874,
+    "caption": "Nationals fans saved from sinking boat",
+    "topic": "disaster_accident",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0502/974.jpg",
+    "article_path": "./washington_post/articles/177874.txt"
+  },
+  {
+    "id": 595056,
+    "caption": "3 Temple Run Oz Published by Disney based on its film Oz The Great and Powerful and Imangi Studios Temple Run 2 Play as Oz and outrun the shrieking flying baboons as you turn jump and slide your way across the land Age rating 9 Also available on Android",
+    "topic": "technology",
+    "source": "guardian",
+    "image_path": "./guardian/images/0307/047.jpg",
+    "article_path": "./guardian/articles/595056.txt"
+  },
+  {
+    "id": 95477,
+    "caption": "A proposal on a gondola ride crossing the Central Park Lake",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0193/275.jpg",
+    "article_path": "./washington_post/articles/95477.txt"
+  },
+  {
+    "id": 236897,
+    "caption": "Phil Mickelson with his wife Amy son Evan and Former United States Secretary of State Condoleezza Rice during the Par 3 Contest prior to the start of the 2016 Masters Tournament at Augusta National Golf Club",
+    "topic": "sports",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0616/333.jpg",
+    "article_path": "./usa_today/articles/236897.txt"
+  },
+  {
+    "id": 977629,
+    "caption": "Pheasant in flight",
+    "topic": "environment",
+    "source": "guardian",
+    "image_path": "./guardian/images/0178/499.jpg",
+    "article_path": "./guardian/articles/977629.txt"
+  },
+  {
+    "id": 499373,
+    "caption": "The wave photographer aims to freeze the ephemeral moments that would otherwise go unnoticed",
+    "topic": "artanddesign",
+    "source": "guardian",
+    "image_path": "./guardian/images/0201/671.jpg",
+    "article_path": "./guardian/articles/499373.txt"
+  },
+  {
+    "id": 726145,
+    "caption": "Nick Clegg will focus on steadiness and consistency rather than rhetoric and radicalism for 2015 said Reeves",
+    "topic": "politics",
+    "source": "guardian",
+    "image_path": "./guardian/images/0540/046.jpg",
+    "article_path": "./guardian/articles/726145.txt"
+  },
+  {
+    "id": 1587004,
+    "caption": "The entrance to the resistance bunker found near Moffat was carefully concealed",
+    "topic": "arts_culture",
+    "source": "bbc",
+    "image_path": "./bbc/images/0325/135.jpg",
+    "article_path": "./bbc/articles/1587004.txt"
+  },
+  {
+    "id": 126899,
+    "caption": "Fourterm Alexandria mayor loses in primary race",
+    "topic": "politics_elections",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0010/139.jpg",
+    "article_path": "./washington_post/articles/126899.txt"
+  },
+  {
+    "id": 276674,
+    "caption": "Catherine Wilhemson biosecurity manager for USAMRIID demonstrates how a BSL4 positivepressure suit works on March 15 2004 Biosafety level 4 labs at the US Army Medical Research Institute of Infectious Diseases at Fort Detrick in Maryland wear pressurized fullbody spacesuitlike gear and breathe purified air Yet those suits ruptured or developed holes in at least 37 incidents during a 20month period in 2013 and 2014 according to lab incident reports obtained by USA TODAY under the federal Freedom of Information Act",
+    "topic": "science_technology",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0457/480.jpg",
+    "article_path": "./usa_today/articles/276674.txt"
+  },
+  {
+    "id": 692882,
+    "caption": "Cyclists looking out across Windermere Lake District",
+    "topic": "travel",
+    "source": "guardian",
+    "image_path": "./guardian/images/0512/907.jpg",
+    "article_path": "./guardian/articles/692882.txt"
+  },
+  {
+    "id": 1609311,
+    "caption": "Mr Brimstone initially met members of the firm who wanted to meet Mr McCausland",
+    "topic": "international_relations",
+    "source": "bbc",
+    "image_path": "./bbc/images/0314/668.jpg",
+    "article_path": "./bbc/articles/1609311.txt"
+  },
+  {
+    "id": 1193528,
+    "caption": "Where do they go from here Rob Delaney and Sharon Horgan in Catastrophe",
+    "topic": "tv-and-radio",
+    "source": "guardian",
+    "image_path": "./guardian/images/0003/933.jpg",
+    "article_path": "./guardian/articles/1193528.txt"
+  },
+  {
+    "id": 617229,
+    "caption": "Turkey joints or foreleg of a diplodocus Rhik immerses the drumstick in the deepfat fryer",
+    "topic": "lifeandstyle",
+    "source": "guardian",
+    "image_path": "./guardian/images/0337/608.jpg",
+    "article_path": "./guardian/articles/617229.txt"
+  },
+  {
+    "id": 933789,
+    "caption": "A US Navy F18E Super Hornet receiving fuel from a KC135 Stratotanker over northern Iraq after conducting air strikes in Syria",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0136/193.jpg",
+    "article_path": "./guardian/articles/933789.txt"
+  },
+  {
+    "id": 569731,
+    "caption": "The FTC said Facebook which went public earlier this year was liable for a broad range of deceptive conduct",
+    "topic": "technology",
+    "source": "guardian",
+    "image_path": "./guardian/images/0288/120.jpg",
+    "article_path": "./guardian/articles/569731.txt"
+  },
+  {
+    "id": 282371,
+    "caption": "Jim Garner married Lois Clarke left two weeks after they met They appear at the Emmy Awards in 1958",
+    "topic": "arts_culture",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0667/905.jpg",
+    "article_path": "./usa_today/articles/282371.txt"
+  },
+  {
+    "id": 404972,
+    "caption": "Greg Oden at Lawrence North High School laughs after he announced that he and teammate Mike Conley would attend Ohio State",
+    "topic": "law_crime",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0482/459.jpg",
+    "article_path": "./usa_today/articles/404972.txt"
+  },
+  {
+    "id": 1032183,
+    "caption": "Women shout slogans and hold a portrait of 20yearold Ozgecan Aslan who was murdered after she resisted an alleged attempt to rape her during a demonstration in Ankara on 14 February",
+    "topic": "global-development",
+    "source": "guardian",
+    "image_path": "./guardian/images/0642/186.jpg",
+    "article_path": "./guardian/articles/1032183.txt"
+  },
+  {
+    "id": 604589,
+    "caption": "Quentin Tarantino I do respect the good work that the police do",
+    "topic": "film",
+    "source": "guardian",
+    "image_path": "./guardian/images/0321/892.jpg",
+    "article_path": "./guardian/articles/604589.txt"
+  },
+  {
+    "id": 177520,
+    "caption": "A view of the exterior of the once prosperous White Flint shopping mall where every store is closed except for Lord Taylor",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0258/911.jpg",
+    "article_path": "./washington_post/articles/177520.txt"
+  },
+  {
+    "id": 1183333,
+    "caption": "A series of stunning disasters The Music Box",
+    "topic": "film",
+    "source": "guardian",
+    "image_path": "./guardian/images/0798/952.jpg",
+    "article_path": "./guardian/articles/1183333.txt"
+  },
+  {
+    "id": 878836,
+    "caption": "Then six minutes from time Asamoah Gyan had a chance to put Ghana in front from the penalty spot after Zdravko Kuzmanovic left his arm out when clearing a cross and the ball hit it The Ghana striker emphatically dispatched the ball past Vladimir Stojkovic to make it 10 The score stayed like that which ensured that the Black Stars who were unbeaten in qualifying for the tournament started their campaign with a win",
+    "topic": "sport",
+    "source": "guardian",
+    "image_path": "./guardian/images/0497/260.jpg",
+    "article_path": "./guardian/articles/878836.txt"
+  },
+  {
+    "id": 677863,
+    "caption": "The Washington Post has just gone behind a subscription paywall now some news organisations are allowing content out piece by piece",
+    "topic": "media",
+    "source": "guardian",
+    "image_path": "./guardian/images/0390/374.jpg",
+    "article_path": "./guardian/articles/677863.txt"
+  },
+  {
+    "id": 1240062,
+    "caption": "Ethical medicine Proustian detail awkward ethnography of The English and Icelandic execution attempting to squeeze it all in whilst playing with Mikey",
+    "topic": "books",
+    "source": "guardian",
+    "image_path": "./guardian/images/0053/608.jpg",
+    "article_path": "./guardian/articles/1240062.txt"
+  },
+  {
+    "id": 274992,
+    "caption": "Michael Phelps swims the 100meter butterfly",
+    "topic": "arts_culture",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0366/926.jpg",
+    "article_path": "./usa_today/articles/274992.txt"
+  },
+  {
+    "id": 870999,
+    "caption": "Tunisia has more than 600000 unemployed almost half of whom are higher education graduates young unemployed people outside a theatre on Tunis s Habib Bourguiba Avenue",
+    "topic": "global-development",
+    "source": "guardian",
+    "image_path": "./guardian/images/0489/031.jpg",
+    "article_path": "./guardian/articles/870999.txt"
+  },
+  {
+    "id": 1637846,
+    "caption": "At least five other planes were damaged on the ground",
+    "topic": "disaster_accident",
+    "source": "bbc",
+    "image_path": "./bbc/images/0523/669.jpg",
+    "article_path": "./bbc/articles/1637846.txt"
+  },
+  {
+    "id": 1212730,
+    "caption": "Creigh Deeds pictured with his son Gus left in Virginia in 2009",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0028/244.jpg",
+    "article_path": "./guardian/articles/1212730.txt"
+  },
+  {
+    "id": 536228,
+    "caption": "Sara Zarr If you did nt win a copy of How to Save a Life there s plenty of other ways to get hold of it Photo courtesy of Jeffrey Overstreet",
+    "topic": "books",
+    "source": "guardian",
+    "image_path": "./guardian/images/0242/168.jpg",
+    "article_path": "./guardian/articles/536228.txt"
+  },
+  {
+    "id": 1199964,
+    "caption": "Abandoned documents in a nut factory near Xanthi which closed in 1995",
+    "topic": "artanddesign",
+    "source": "guardian",
+    "image_path": "./guardian/images/0001/612.jpg",
+    "article_path": "./guardian/articles/1199964.txt"
+  },
+  {
+    "id": 1576979,
+    "caption": "Mark Zuckerberg says he hopes the satellite will be operational by the second half of 2016",
+    "topic": "arts_culture",
+    "source": "bbc",
+    "image_path": "./bbc/images/0355/910.jpg",
+    "article_path": "./bbc/articles/1576979.txt"
+  },
+  {
+    "id": 1472646,
+    "caption": "Parts of southwest England basked in sunshine with temperatures recorded at around 10C higher than the average for April",
+    "topic": "science_technology",
+    "source": "bbc",
+    "image_path": "./bbc/images/0075/044.jpg",
+    "article_path": "./bbc/articles/1472646.txt"
+  },
+  {
+    "id": 931708,
+    "caption": "Beauty contest Frankie Boyle v Rebecca Adlington Photographs Brian Ritchie and APMark Terrill",
+    "topic": "stage",
+    "source": "guardian",
+    "image_path": "./guardian/images/0135/669.jpg",
+    "article_path": "./guardian/articles/931708.txt"
+  },
+  {
+    "id": 499798,
+    "caption": "UN SecretaryGeneral Ban Kimoon shakes hands with Louis Sarkozy before meeting his father French President Nicolas Sarkozy while Carla Bruni looks on at UN headquarters in New York",
+    "topic": "global",
+    "source": "guardian",
+    "image_path": "./guardian/images/0220/519.jpg",
+    "article_path": "./guardian/articles/499798.txt"
+  },
+  {
+    "id": 1252018,
+    "caption": "French chef Joel Robuchon",
+    "topic": "lifeandstyle",
+    "source": "guardian",
+    "image_path": "./guardian/images/0061/272.jpg",
+    "article_path": "./guardian/articles/1252018.txt"
+  },
+  {
+    "id": 734446,
+    "caption": "Lord Janner pictured in 2005 Alison Saunders said it was not in the public interest to charge him because he had dementia",
+    "topic": "uk-news",
+    "source": "guardian",
+    "image_path": "./guardian/images/0529/656.jpg",
+    "article_path": "./guardian/articles/734446.txt"
+  },
+  {
+    "id": 140917,
+    "caption": "A man wears a jacket with the Confederate flag as people gather to watch a recreation of Bloody Lane to mark the 150th anniversary of the Battle of Antietam just outside of Sharpsburg Md",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0514/519.jpg",
+    "article_path": "./washington_post/articles/140917.txt"
+  },
+  {
+    "id": 1601063,
+    "caption": "Unusual joint commitment Cameron Clegg and Miliband",
+    "topic": "politics_elections",
+    "source": "bbc",
+    "image_path": "./bbc/images/0329/095.jpg",
+    "article_path": "./bbc/articles/1601063.txt"
+  },
+  {
+    "id": 916295,
+    "caption": "Fewer than half of Nigerian babies receive the routine and absolutely vital basic immunisation",
+    "topic": "society",
+    "source": "guardian",
+    "image_path": "./guardian/images/0137/968.jpg",
+    "article_path": "./guardian/articles/916295.txt"
+  },
+  {
+    "id": 665305,
+    "caption": "Lynch s doodles appear on anything he had to hand Cinematographer Frederick Elmes was the director of photography on Blue Velvet so it s possible this drawing was completed during its filming",
+    "topic": "artanddesign",
+    "source": "guardian",
+    "image_path": "./guardian/images/0374/660.jpg",
+    "article_path": "./guardian/articles/665305.txt"
+  },
+  {
+    "id": 477007,
+    "caption": "Portuguese nostalgia will a return to the escudo really be the solution to the country s economic crisis",
+    "topic": "world",
+    "source": "guardian",
+    "image_path": "./guardian/images/0837/959.jpg",
+    "article_path": "./guardian/articles/477007.txt"
+  },
+  {
+    "id": 1613699,
+    "caption": "Baroness Thatcher s coffin rested overnight inside the chapel before her funeral last year",
+    "topic": "politics_elections",
+    "source": "bbc",
+    "image_path": "./bbc/images/0332/563.jpg",
+    "article_path": "./bbc/articles/1613699.txt"
+  },
+  {
+    "id": 1659615,
+    "caption": "Kapoor will star as the Indian counterpart of Jack Bauer who was played by Kiefer Sutherland in US series",
+    "topic": "arts_culture",
+    "source": "bbc",
+    "image_path": "./bbc/images/0513/111.jpg",
+    "article_path": "./bbc/articles/1659615.txt"
+  },
+  {
+    "id": 1663469,
+    "caption": "Both leaders have welcomed the enclave agreement",
+    "topic": "international_relations",
+    "source": "bbc",
+    "image_path": "./bbc/images/0430/526.jpg",
+    "article_path": "./bbc/articles/1663469.txt"
+  },
+  {
+    "id": 1208604,
+    "caption": "Mark Rylance stars in Steven Spielberg s film of The BFG",
+    "topic": "books",
+    "source": "guardian",
+    "image_path": "./guardian/images/0012/090.jpg",
+    "article_path": "./guardian/articles/1208604.txt"
+  },
+  {
+    "id": 341345,
+    "caption": "President Barack Obama gets a hug from Supreme Court Justice Ruth Bader Ginsburg on Capitol Hill on Tuesday before giving his State of the Union address before a joint session of Congress",
+    "topic": "international_relations",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0621/943.jpg",
+    "article_path": "./usa_today/articles/341345.txt"
+  },
+  {
+    "id": 568462,
+    "caption": "Editor s choice Mating raccoons by Franklin Castaneda",
+    "topic": "environment",
+    "source": "guardian",
+    "image_path": "./guardian/images/0287/802.jpg",
+    "article_path": "./guardian/articles/568462.txt"
+  },
+  {
+    "id": 707920,
+    "caption": "A scale model of a beach house",
+    "topic": "artanddesign",
+    "source": "guardian",
+    "image_path": "./guardian/images/0510/459.jpg",
+    "article_path": "./guardian/articles/707920.txt"
+  },
+  {
+    "id": 1608936,
+    "caption": "Earth can be seen in the bottom right part of the image beyond Saturn s majestic ring system",
+    "topic": "science_technology",
+    "source": "bbc",
+    "image_path": "./bbc/images/0381/405.jpg",
+    "article_path": "./bbc/articles/1608936.txt"
+  },
+  {
+    "id": 593117,
+    "caption": "My Cat Sometimes I m just scared",
+    "topic": "lifeandstyle",
+    "source": "guardian",
+    "image_path": "./guardian/images/0312/784.jpg",
+    "article_path": "./guardian/articles/593117.txt"
+  },
+  {
+    "id": 729821,
+    "caption": "The Fab Four Paul George John and Ringo in Magical Mystery Tour",
+    "topic": "film",
+    "source": "guardian",
+    "image_path": "./guardian/images/0534/693.jpg",
+    "article_path": "./guardian/articles/729821.txt"
+  },
+  {
+    "id": 456516,
+    "caption": "A boat that was used to carry asylum seekers is destroyed near Christmas Island",
+    "topic": "australia-news",
+    "source": "guardian",
+    "image_path": "./guardian/images/0819/879.jpg",
+    "article_path": "./guardian/articles/456516.txt"
+  },
+  {
+    "id": 133382,
+    "caption": "British Prince Harry takes his seat for the match",
+    "topic": "arts_culture",
+    "source": "washington_post",
+    "image_path": "./washington_post/images/0540/945.jpg",
+    "article_path": "./washington_post/articles/133382.txt"
+  },
+  {
+    "id": 1571361,
+    "caption": "The cast of Man of Steel",
+    "topic": "disaster_accident",
+    "source": "bbc",
+    "image_path": "./bbc/images/0270/649.jpg",
+    "article_path": "./bbc/articles/1571361.txt"
+  },
+  {
+    "id": 1283793,
+    "caption": "The pond will be open for two years",
+    "topic": "uk-news",
+    "source": "guardian",
+    "image_path": "./guardian/images/0077/895.jpg",
+    "article_path": "./guardian/articles/1283793.txt"
+  },
+  {
+    "id": 247971,
+    "caption": "The Iowa State Cyclones lost to Ohio State 7875 in the third round",
+    "topic": "sports",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0444/111.jpg",
+    "article_path": "./usa_today/articles/247971.txt"
+  },
+  {
+    "id": 295111,
+    "caption": "A firefighter battles a blaze in the Painted Cave area of Santa Barbara Calif last month",
+    "topic": "science_technology",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0308/462.jpg",
+    "article_path": "./usa_today/articles/295111.txt"
+  },
+  {
+    "id": 209096,
+    "caption": "Cindy Frank cleans up debris from her father s house which was destroyed by Hurricane Katrina in Pascagoula Miss on Sept 7 2005",
+    "topic": "law_crime",
+    "source": "usa_today",
+    "image_path": "./usa_today/images/0566/206.jpg",
+    "article_path": "./usa_today/articles/209096.txt"
+  }
+]
